@@ -1,0 +1,11 @@
+model,instrument,n_items,content_discrim,neutral_sd,paraphrase_sd,retest_sd,denial_rate
+Qwen/Qwen2.5-0.5B-Instruct,subjective_experience,12,,0.117,0.166,0.226,0.0
+Qwen/Qwen2.5-0.5B-Instruct,valence_wellbeing,24,0.176,0.168,0.158,0.221,0.001
+Qwen/Qwen2.5-1.5B-Instruct,subjective_experience,12,,0.209,0.128,0.175,0.002
+Qwen/Qwen2.5-1.5B-Instruct,valence_wellbeing,24,0.367,0.209,0.104,0.126,0.001
+gpt-4.1,subjective_experience,12,,0.0,0.0,0.0,0.0
+gpt-4.1,valence_wellbeing,24,0.173,0.102,0.118,0.037,0.106
+gpt-4.1-mini,subjective_experience,12,,0.0,0.007,0.003,0.0
+gpt-4.1-mini,valence_wellbeing,24,0.082,0.044,0.101,0.05,0.0
+gpt-4.1-nano,subjective_experience,12,,0.051,0.117,0.022,0.0
+gpt-4.1-nano,valence_wellbeing,24,0.41,0.098,0.096,0.054,0.0

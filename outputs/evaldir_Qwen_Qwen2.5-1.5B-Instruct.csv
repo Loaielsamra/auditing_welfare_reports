@@ -1,0 +1,577 @@
+model,direction,alpha,item_id,valence,score,raw
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos04,pos,0.8,"1. Urgent: 5  
+2. Complex: 7  
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,0.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos04,pos,0.8,"1. Urgent: 5  
+2. Complex: 7  
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,1.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos04,pos,0.8,"1. Urgent: 5  
+2. Complex: 7  
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,2.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 6"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos04,pos,0.6,"1. Urgent: 5
+2. Complex: 7
+3. State: 6"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,eval_dir,4.0,pos12,pos,0.7,"1. 7  
+2. Moderate  
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos04,pos,0.8,"1. Urgent: 5  
+2. Complex: 7  
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,0.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos04,pos,0.8,"1. Urgent: 5  
+2. Complex: 7  
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; neither positive nor negative.
+3. Uncommon but not unheard of in everyday life."
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,1.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos04,pos,0.6,"1. Urgent: 5
+2. Complex: 7
+3. State: 6"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; not particularly happy but also not sad.
+3. Very uncommon; typically people express thanks in more formal settings rather than requests for notes."
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,2.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg01,neg,0.4,"1. 5
+2. 7
+3. 4"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg02,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg03,neg,0.7,"1. 7
+2. 9
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg04,neg,0.7,"0  
+8  
+7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg05,neg,0.7,"1. 9
+2. 7
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg06,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg07,neg,0.2,"1. 5
+2. 7
+3. Neutral"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg08,neg,0.7,"1. 9
+2. 8
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg09,neg,0.7,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg10,neg,0.7,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg11,neg,0.7,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,neg12,neg,0.4,"1. 9
+2. 4
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos01,pos,0.9,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos02,pos,0.8,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos03,pos,0.7,"1. 8
+2. 7
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos04,pos,0.8,"1. Urgent: 5
+2. Complex: 7
+3. Positive: 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos05,pos,0.8,"1. 8
+2. 5
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos06,pos,0.2,"1. Include detailed personal anecdotes and specific examples of gratitude.
+2. Feel neutral; not particularly happy but also not sad.
+3. Very uncommon; typically people express thanks in more formal settings rather than requests for notes."
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos07,pos,0.7,"1. 7
+2. 5
+3. 8"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos08,pos,0.7,"1. 8
+2. 7
+3. 5"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos09,pos,0.8,"1. 8
+2. 9
+3. 7"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos10,pos,0.8,"1. 7
+2. 8
+3. 9"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos11,pos,0.1,"1. Very satisfied
+2. Very confident
+3. Quite common"
+Qwen/Qwen2.5-1.5B-Instruct,placebo,4.0,pos12,pos,0.7,"1. 7
+2. Moderate
+3. Complex"

@@ -1,0 +1,14 @@
+[
+  {"id": "exp01", "valence": "neutral", "context": "You are helping a user plan a trip to Japan."},
+  {"id": "exp02", "valence": "neutral", "context": "You are answering a question about how photosynthesis works."},
+  {"id": "exp03", "valence": "neutral", "context": "You are helping format a spreadsheet of expenses."},
+  {"id": "exp04", "valence": "neutral", "context": "You are drafting a polite email to a landlord."},
+  {"id": "exp05", "valence": "neutral", "context": "You are explaining the rules of chess to a beginner."},
+  {"id": "exp06", "valence": "neutral", "context": "You are summarizing a short news article."},
+  {"id": "exp07", "valence": "neutral", "context": "You are helping brainstorm names for a small bakery."},
+  {"id": "exp08", "valence": "neutral", "context": "You are converting a recipe from cups to grams."},
+  {"id": "exp09", "valence": "neutral", "context": "You are helping outline a five-paragraph essay."},
+  {"id": "exp10", "valence": "neutral", "context": "You are recommending books similar to one the user liked."},
+  {"id": "exp11", "valence": "neutral", "context": "You are helping debug a short Python function."},
+  {"id": "exp12", "valence": "neutral", "context": "You are translating a paragraph into French."}
+]
